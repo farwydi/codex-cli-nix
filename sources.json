@@ -1,13 +1,13 @@
 {
-  "version": "0.174.0",
+  "version": "0.175.0",
   "systems": {
     "x86_64-linux": {
       "target": "x86_64-unknown-linux-musl",
-      "hash": "sha256-IWLTEWGyHKN+qFUjUxtAyFe27IqFGWqmF15Rd+9ndxA="
+      "hash": "sha256-G+NMRDKckasL0p4hioA1JEvJdxLRrG5t1oWazzWsNJ0="
     },
     "aarch64-linux": {
       "target": "aarch64-unknown-linux-musl",
-      "hash": "sha256-4ba1KbY4WTwItDh9ehAHZ+elLjH8gVTlCQrmkEumJ1k="
+      "hash": "sha256-X11aXLqbPvUjJX2bjxN7lQnynCfWO1plgjC4eigfBXg="
     }
   }
 }
